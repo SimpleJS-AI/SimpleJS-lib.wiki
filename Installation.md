@@ -1,5 +1,3 @@
-## Installation
-
 This is an example of how you may implement the library in your project.
 To include the library in your project, follow these simple example steps.
 
