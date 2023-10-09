@@ -38,7 +38,7 @@ This Class has the following usable Methods:
 |evolve|trains the Population by generating a new generation based on Selection, Crossover and Mutation||newSize = this.populationSize : number (optional)
 
 ### Individual
-A genetic Population is made out of Individuals. An Individual is defined by the Class ```Individual```. By using the ```get``` or ```getFittest``` Methods of the genetic Algorithm, Individual Objects can be obtained. The Individuals contain the following usefull, usable variables: (These Variables should be changed)
+A genetic Population is made out of Individuals. An Individual is defined by the Class ```Individual```. By using the ```get``` or ```getFittest``` Methods of the genetic Algorithm, Individual Objects can be obtained. The Individuals contain the following useful, usable variables: (These Variables should not be changed)
 |Variable|Description|Type|
 |---|---|---|
 |objClass|Class of the assigned Object|function|
