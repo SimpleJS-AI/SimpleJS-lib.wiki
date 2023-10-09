@@ -7,7 +7,7 @@ A Neural Network can be defined by using the Class ```NeuralNetwork```. The Cons
 |input|Size of the input layer|no|
 |hidden|Size of the hidden layer|no|
 |output|Size of the output layer|no|
-|lr|Learning rate|yes|0.1
+|lr|Learning rate|yes|0.1|
 
 This Class has the following usable Methods:
 |Method|Description|Return value|First Parameter|Second Parameter|
@@ -16,3 +16,22 @@ This Class has the following usable Methods:
 |bp|Backpropagation Algorithm that trains the Neural Network by tuning the Weights. As Parameters are input and the corresponding desired output needed. It returns just debug data.|Array[...any]|input : Array[...number]|desired_output : Array[...number]|
 
 ## Genetic Algorithm
+The genetic Algorithm can be defined by using the Class ```GeneticAlgorithm```. The Constructor of this class needs the following values in the following order:
+|Parameter|Description|optional|Default|
+|---|---|---|---|
+|populationSize|Size of the Population|no|
+|nnInput|Size of the input layer of the Neural Network|no|
+|nnHidden|Size of the hidden layer of the Neural Network|no|
+|nnOutput|Size of the output layer of the Neural Network|no|
+|nnLr|Learning rate of the Neural Network|yes|0.1|
+|objClass|Class that is used for the Object an Individual is based on|no|
+|...args|Parameters for the Constructor defining the Object of an Individual|yes|
+
+This Class has the following usable Methods:
+|Method|Description|Return value|First Parameter|
+|---|---|---|---|
+|setThreshold|For setting the Threshold. The Threshold is used in the Selection process||threshold : number|
+|setLr|For setting the genetic Learning Rate. By default, the genetic Learning Rate equals the Learning Rate of the Neural Network. The genetic Learning Rate is used in the Mutation process||lr : number|
+|get|Returns the Object of the by the index selected Individual|object|index : number|
+|getFittest|Returns the fittest (highest Fitness value) Individual of the current population|Individual|
+|forEach|overwrites the original ForEach function. Applies some Function to every Individual's Object||func : function|
