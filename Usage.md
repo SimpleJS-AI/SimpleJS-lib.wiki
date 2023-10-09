@@ -1,0 +1,1 @@
+The library includes two different learning algorithms. Backpropagation is used for supervised learning, while the genetic Algorithm can be implemented for projects needing unsupervised methods. Everything uses the structure of a Feed Forward Neural Network.
