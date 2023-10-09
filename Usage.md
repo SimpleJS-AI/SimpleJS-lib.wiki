@@ -35,3 +35,19 @@ This Class has the following usable Methods:
 |get|Returns the Object of the by the index selected Individual|object|index : number|
 |getFittest|Returns the fittest (highest Fitness value) Individual of the current population|Individual|
 |forEach|overwrites the original ForEach function. Applies some Function to every Individual's Object||func : function|
+|evolve|trains the Population by generating a new generation based on Selection, Crossover and Mutation||newSize = this.populationSize : number (optional)
+
+### Individual
+A genetic Population is made out of Individuals. An Individual is defined by the Class ```Individual```. By using the ```get``` or ```getFittest``` Methods of the genetic Algorithm, Individual Objects can be obtained. The Individuals contain the following usefull, usable variables: (These Variables should be changed)
+|Variable|Description|Type|
+|---|---|---|
+|objClass|Class of the assigned Object|function|
+|args|Array of every Argument used for the Object|Array[...any]|
+|nn|Neural Network from the Individual|NeuralNetwork|
+|fitness|Fitness value from the Individual|number|
+|obj|The Object where the Individual is based of|object|
+
+The following Method allows the fitness value to be changed:
+|Method|Return value|First Parameter|
+|---|---|---|
+|setFitness||fitnessValue : number|
